@@ -1,7 +1,4 @@
 #EXTM3U x-tvg-url="https://gh-proxy.org/https://raw.githubusercontent.com/chao92645/mytvs/main/epg/merged.xml"
-#EXT-X-APP APTV
-#EXT-X-APTV-TYPE remote
-#EXT-X-SUB-URL https://v4.gh-proxy.org/https://raw.githubusercontent.com/chao92645/mytvs/refs/heads/main/hnyd.m3u
 
 #EXTM3U
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/chao92645/live/refs/heads/main/tv/CCTV1.png" group-title="央视",CCTV1
